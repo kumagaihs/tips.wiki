@@ -21,16 +21,18 @@ virtualenv --system-site-packages -p python3 ./tsflow
 ```
 tensorflowのインストール
 ```
+source tsflow/bin/activate
  (tsflow)pip install --upgrade tensorflow
-```
 
-インストールの検証
-```
+# インストールの検証
  (tsflow)python -c "import tensorflow as tf;print(tf.reduce_sum(tf.random.normal([1000, 1000])))"
+
+# virturlenvの終了
+deactivate
 ```
 
 tensorflowのgit clone
 ```
-cd tsflow
+cd ~/tsflow
 git clone https://github.com/tensorflow/tensorflow.git
 ```
