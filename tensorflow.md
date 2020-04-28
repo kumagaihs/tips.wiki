@@ -28,3 +28,9 @@ tensorflowのインストール
 ```
  (tsflow)python -c "import tensorflow as tf;print(tf.reduce_sum(tf.random.normal([1000, 1000])))"
 ```
+
+tensorflowのgit clone
+```
+cd tsflow
+git clone https://github.com/tensorflow/tensorflow.git
+```
